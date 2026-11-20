@@ -1,204 +1,128 @@
 <svg width="800" height="300" viewBox="0 0 800 300" xmlns="http://www.w3.org/2000/svg" role="img">
-  <title>Bug hunter — Jahidur Rahman QA Automation Engineer</title>
-  <desc>Animated radar banner with live bug detection counter and tech stack</desc>
-
-  <rect width="800" height="300" rx="14" fill="#0d1117"/>
-  <rect width="800" height="300" rx="14" fill="#0F6E56" fill-opacity="0.05"/>
-
-  <!-- radar rings -->
-  <circle cx="158" cy="150" r="122" fill="none" stroke="#1D9E75" stroke-width="0.7" opacity="0.2"/>
-  <circle cx="158" cy="150" r="85"  fill="none" stroke="#1D9E75" stroke-width="0.5" opacity="0.15"/>
-  <circle cx="158" cy="150" r="48"  fill="none" stroke="#1D9E75" stroke-width="0.5" opacity="0.12"/>
-
-  <!-- crosshairs -->
-  <line x1="36"  y1="150" x2="280" y2="150" stroke="#1D9E75" stroke-width="0.5" opacity="0.12"/>
-  <line x1="158" y1="28"  x2="158" y2="272" stroke="#1D9E75" stroke-width="0.5" opacity="0.12"/>
-  <line x1="72"  y1="64"  x2="244" y2="236" stroke="#1D9E75" stroke-width="0.4" opacity="0.06"/>
-  <line x1="244" y1="64"  x2="72"  y2="236" stroke="#1D9E75" stroke-width="0.4" opacity="0.06"/>
-
-  <!-- sweep trails -->
-  <line x1="158" y1="150" x2="280" y2="150" stroke="#1D9E75" stroke-width="24" opacity="0.04">
-    <animateTransform attributeName="transform" type="rotate" from="-36 158 150" to="324 158 150" dur="3.2s" repeatCount="indefinite"/>
-  </line>
-  <line x1="158" y1="150" x2="280" y2="150" stroke="#1D9E75" stroke-width="15" opacity="0.09">
-    <animateTransform attributeName="transform" type="rotate" from="-22 158 150" to="338 158 150" dur="3.2s" repeatCount="indefinite"/>
-  </line>
-  <line x1="158" y1="150" x2="280" y2="150" stroke="#1D9E75" stroke-width="7" opacity="0.2">
-    <animateTransform attributeName="transform" type="rotate" from="-11 158 150" to="349 158 150" dur="3.2s" repeatCount="indefinite"/>
-  </line>
-  <!-- main sweep -->
-  <line x1="158" y1="150" x2="280" y2="150" stroke="#1D9E75" stroke-width="1.8" opacity="0.95">
-    <animateTransform attributeName="transform" type="rotate" from="0 158 150" to="360 158 150" dur="3.2s" repeatCount="indefinite"/>
-  </line>
-
-  <!-- bug 1 — red, outer -->
-  <g>
-    <animateTransform attributeName="transform" type="rotate" from="0 158 150" to="-360 158 150" dur="3.2s" repeatCount="indefinite"/>
-    <circle cx="256" cy="150" r="5.5" fill="#E24B4A"/>
-    <line x1="252" y1="146" x2="247" y2="141" stroke="#E24B4A" stroke-width="1.2" opacity="0.85"/>
-    <line x1="260" y1="146" x2="265" y2="141" stroke="#E24B4A" stroke-width="1.2" opacity="0.85"/>
-    <line x1="250" y1="150" x2="244" y2="150" stroke="#E24B4A" stroke-width="1.2" opacity="0.85"/>
-    <line x1="262" y1="150" x2="268" y2="150" stroke="#E24B4A" stroke-width="1.2" opacity="0.85"/>
-    <line x1="252" y1="154" x2="247" y2="159" stroke="#E24B4A" stroke-width="1.2" opacity="0.85"/>
-    <line x1="260" y1="154" x2="265" y2="159" stroke="#E24B4A" stroke-width="1.2" opacity="0.85"/>
-  </g>
-  <!-- bug 2 — amber, mid -->
-  <g>
-    <animateTransform attributeName="transform" type="rotate" from="95 158 150" to="-265 158 150" dur="3.2s" repeatCount="indefinite"/>
-    <circle cx="222" cy="150" r="4.5" fill="#EF9F27"/>
-    <line x1="219" y1="147" x2="215" y2="143" stroke="#EF9F27" stroke-width="1.1" opacity="0.85"/>
-    <line x1="225" y1="147" x2="229" y2="143" stroke="#EF9F27" stroke-width="1.1" opacity="0.85"/>
-    <line x1="217" y1="150" x2="212" y2="150" stroke="#EF9F27" stroke-width="1.1" opacity="0.85"/>
-    <line x1="227" y1="150" x2="232" y2="150" stroke="#EF9F27" stroke-width="1.1" opacity="0.85"/>
-    <line x1="219" y1="153" x2="215" y2="157" stroke="#EF9F27" stroke-width="1.1" opacity="0.85"/>
-    <line x1="225" y1="153" x2="229" y2="157" stroke="#EF9F27" stroke-width="1.1" opacity="0.85"/>
-  </g>
-  <!-- bug 3 — pink, inner -->
-  <g>
-    <animateTransform attributeName="transform" type="rotate" from="200 158 150" to="-160 158 150" dur="3.2s" repeatCount="indefinite"/>
-    <circle cx="192" cy="150" r="4" fill="#F09595"/>
-    <line x1="189" y1="147" x2="186" y2="144" stroke="#F09595" stroke-width="1" opacity="0.85"/>
-    <line x1="195" y1="147" x2="198" y2="144" stroke="#F09595" stroke-width="1" opacity="0.85"/>
-    <line x1="188" y1="150" x2="184" y2="150" stroke="#F09595" stroke-width="1" opacity="0.85"/>
-    <line x1="196" y1="150" x2="200" y2="150" stroke="#F09595" stroke-width="1" opacity="0.85"/>
-    <line x1="189" y1="153" x2="186" y2="156" stroke="#F09595" stroke-width="1" opacity="0.85"/>
-    <line x1="195" y1="153" x2="198" y2="156" stroke="#F09595" stroke-width="1" opacity="0.85"/>
-  </g>
-  <!-- bug 4 — purple, mid -->
-  <g>
-    <animateTransform attributeName="transform" type="rotate" from="300 158 150" to="-60 158 150" dur="3.2s" repeatCount="indefinite"/>
-    <circle cx="236" cy="150" r="3.5" fill="#7F77DD"/>
-    <line x1="233" y1="147" x2="230" y2="144" stroke="#7F77DD" stroke-width="1" opacity="0.85"/>
-    <line x1="239" y1="147" x2="242" y2="144" stroke="#7F77DD" stroke-width="1" opacity="0.85"/>
-    <line x1="232" y1="150" x2="228" y2="150" stroke="#7F77DD" stroke-width="1" opacity="0.85"/>
-    <line x1="240" y1="150" x2="244" y2="150" stroke="#7F77DD" stroke-width="1" opacity="0.85"/>
-    <line x1="233" y1="153" x2="230" y2="156" stroke="#7F77DD" stroke-width="1" opacity="0.85"/>
-    <line x1="239" y1="153" x2="242" y2="156" stroke="#7F77DD" stroke-width="1" opacity="0.85"/>
-  </g>
-  <!-- bug 5 — teal, outer -->
-  <g>
-    <animateTransform attributeName="transform" type="rotate" from="155 158 150" to="-205 158 150" dur="3.2s" repeatCount="indefinite"/>
-    <circle cx="250" cy="150" r="4" fill="#5DCAA5"/>
-    <line x1="247" y1="147" x2="243" y2="143" stroke="#5DCAA5" stroke-width="1.1" opacity="0.85"/>
-    <line x1="253" y1="147" x2="257" y2="143" stroke="#5DCAA5" stroke-width="1.1" opacity="0.85"/>
-    <line x1="245" y1="150" x2="240" y2="150" stroke="#5DCAA5" stroke-width="1.1" opacity="0.85"/>
-    <line x1="255" y1="150" x2="260" y2="150" stroke="#5DCAA5" stroke-width="1.1" opacity="0.85"/>
-    <line x1="247" y1="153" x2="243" y2="157" stroke="#5DCAA5" stroke-width="1.1" opacity="0.85"/>
-    <line x1="253" y1="153" x2="257" y2="157" stroke="#5DCAA5" stroke-width="1.1" opacity="0.85"/>
-  </g>
-
-  <!-- detection ping -->
-  <circle cx="158" cy="28" r="0" fill="#1D9E75" opacity="0">
-    <animate attributeName="r"       values="0;0;0;0;5;5;0"           keyTimes="0;0.55;0.60;0.65;0.72;0.85;1" dur="3.2s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0;0;0;0;1;1;0"           keyTimes="0;0.55;0.60;0.65;0.72;0.85;1" dur="3.2s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="158" cy="28" r="0" fill="none" stroke="#1D9E75" stroke-width="1.5" opacity="0">
-    <animate attributeName="r"       values="0;0;0;0;7;22"            keyTimes="0;0.55;0.62;0.65;0.72;1"     dur="3.2s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0;0;0;0;0.7;0"           keyTimes="0;0.55;0.62;0.65;0.72;1"     dur="3.2s" repeatCount="indefinite"/>
-  </circle>
-
-  <!-- radar center -->
-  <circle cx="158" cy="150" r="7"   fill="#1D9E75"/>
-  <circle cx="158" cy="150" r="3.5" fill="#0d1117"/>
-  <circle cx="158" cy="150" r="1.5" fill="#1D9E75"/>
-
-  <!-- ── RIGHT PANEL ────────────────────────────────── -->
-  <line x1="308" y1="24" x2="308" y2="276" stroke="#1D9E75" stroke-width="0.5" opacity="0.18"/>
-
-  <!-- title -->
-  <text x="328" y="58" font-family="'Courier New',monospace" font-size="24" font-weight="700" fill="#e6edf3" letter-spacing="-0.5">bug hunter</text>
-  <text x="328" y="76" font-family="'Courier New',monospace" font-size="11" fill="#1D9E75">// breaking things on purpose</text>
-
-  <line x1="328" y1="88" x2="778" y2="88" stroke="#1D9E75" stroke-width="0.5" opacity="0.25"/>
-
-  <!-- STACK GRID: 4 cols x 2 rows, each card 108w x 46h, gap 10 -->
-  <!-- row 1 -->
-  <!-- Playwright -->
-  <rect x="328" y="98" width="106" height="46" rx="6" fill="#0F6E56" fill-opacity="0.2" stroke="#1D9E75" stroke-width="0.8"/>
-  <text x="338" y="114" font-family="'Courier New',monospace" font-size="11" font-weight="700" fill="#5DCAA5">Playwright</text>
-  <text x="338" y="130" font-family="'Courier New',monospace" font-size="9"  fill="#085041">e2e automation</text>
-
-  <!-- TypeScript -->
-  <rect x="444" y="98" width="106" height="46" rx="6" fill="#185FA5" fill-opacity="0.18" stroke="#378ADD" stroke-width="0.8"/>
-  <text x="454" y="114" font-family="'Courier New',monospace" font-size="11" font-weight="700" fill="#85B7EB">TypeScript</text>
-  <text x="454" y="130" font-family="'Courier New',monospace" font-size="9"  fill="#0C447C">typed scripts</text>
-
-  <!-- CI/CD -->
-  <rect x="560" y="98" width="106" height="46" rx="6" fill="#534AB7" fill-opacity="0.18" stroke="#7F77DD" stroke-width="0.8"/>
-  <text x="570" y="114" font-family="'Courier New',monospace" font-size="11" font-weight="700" fill="#AFA9EC">CI/CD</text>
-  <text x="570" y="130" font-family="'Courier New',monospace" font-size="9"  fill="#3C3489">GitHub Actions</text>
-
-  <!-- Docker -->
-  <rect x="676" y="98" width="102" height="46" rx="6" fill="#185FA5" fill-opacity="0.14" stroke="#378ADD" stroke-width="0.8"/>
-  <text x="686" y="114" font-family="'Courier New',monospace" font-size="11" font-weight="700" fill="#85B7EB">Docker</text>
-  <text x="686" y="130" font-family="'Courier New',monospace" font-size="9"  fill="#0C447C">containers</text>
-
-  <!-- row 2 -->
-  <!-- AWS -->
-  <rect x="328" y="154" width="106" height="46" rx="6" fill="#BA7517" fill-opacity="0.16" stroke="#EF9F27" stroke-width="0.8"/>
-  <text x="338" y="170" font-family="'Courier New',monospace" font-size="11" font-weight="700" fill="#FAC775">AWS</text>
-  <text x="338" y="186" font-family="'Courier New',monospace" font-size="9"  fill="#633806">cloud infra</text>
-
-  <!-- Jira -->
-  <rect x="444" y="154" width="106" height="46" rx="6" fill="#185FA5" fill-opacity="0.16" stroke="#378ADD" stroke-width="0.8"/>
-  <text x="454" y="170" font-family="'Courier New',monospace" font-size="11" font-weight="700" fill="#85B7EB">Jira</text>
-  <text x="454" y="186" font-family="'Courier New',monospace" font-size="9"  fill="#0C447C">issue tracking</text>
-
-  <!-- JMeter -->
-  <rect x="560" y="154" width="106" height="46" rx="6" fill="#993C1D" fill-opacity="0.18" stroke="#D85A30" stroke-width="0.8"/>
-  <text x="570" y="170" font-family="'Courier New',monospace" font-size="11" font-weight="700" fill="#F0997B">JMeter</text>
-  <text x="570" y="186" font-family="'Courier New',monospace" font-size="9"  fill="#712B13">load testing</text>
-
-  <!-- Tech Support -->
-  <rect x="676" y="154" width="102" height="46" rx="6" fill="#0F6E56" fill-opacity="0.14" stroke="#1D9E75" stroke-width="0.8"/>
-  <text x="686" y="170" font-family="'Courier New',monospace" font-size="11" font-weight="700" fill="#5DCAA5">Support</text>
-  <text x="686" y="186" font-family="'Courier New',monospace" font-size="9"  fill="#085041">L2 technical</text>
-
-  <!-- ── INTERACTIVE ELEMENTS ROW ───────────────────── -->
-  <line x1="328" y1="210" x2="778" y2="210" stroke="#1D9E75" stroke-width="0.5" opacity="0.2"/>
-
-  <!-- live dot + scanning label -->
-  <circle cx="340" cy="228" r="5" fill="#1D9E75">
-    <animate attributeName="opacity" values="1;0.2;1" dur="1.8s" repeatCount="indefinite"/>
-  </circle>
-  <text x="352" y="233" font-family="'Courier New',monospace" font-size="10" fill="#1D9E75">scanning</text>
-
-  <!-- bugs detected counter — cycles 0→1→2→3→4→5 -->
-  <text x="430" y="224" font-family="'Courier New',monospace" font-size="9" fill="#444441">bugs detected</text>
-  <text x="430" y="237" font-family="'Courier New',monospace" font-size="14" font-weight="700" fill="#E24B4A">
-    <animate attributeName="textContent" values="0;1;2;3;4;5" calcMode="discrete" keyTimes="0;0.16;0.33;0.5;0.66;0.83" dur="9.6s" repeatCount="indefinite"/>0
-  </text>
-
-  <!-- signal strength bars — 4 bars, animated height -->
-  <text x="502" y="224" font-family="'Courier New',monospace" font-size="9" fill="#444441">signal</text>
-  <!-- bar 1 -->
-  <rect x="502" y="238" width="7" height="8" rx="1" fill="#1D9E75" opacity="0.3">
-    <animate attributeName="opacity" values="0.3;1;0.3" dur="1.2s" begin="0s" repeatCount="indefinite"/>
-  </rect>
-  <!-- bar 2 -->
-  <rect x="513" y="234" width="7" height="12" rx="1" fill="#1D9E75" opacity="0.5">
-    <animate attributeName="opacity" values="0.5;1;0.5" dur="1.2s" begin="0.2s" repeatCount="indefinite"/>
-  </rect>
-  <!-- bar 3 -->
-  <rect x="524" y="230" width="7" height="16" rx="1" fill="#1D9E75" opacity="0.7">
-    <animate attributeName="opacity" values="0.7;1;0.7" dur="1.2s" begin="0.4s" repeatCount="indefinite"/>
-  </rect>
-  <!-- bar 4 -->
-  <rect x="535" y="226" width="7" height="20" rx="1" fill="#1D9E75" opacity="0.9">
-    <animate attributeName="opacity" values="0.9;0.4;0.9" dur="1.2s" begin="0.6s" repeatCount="indefinite"/>
-  </rect>
-
-  <!-- status flash — cycles CLEAR → DETECTED → CLEAR -->
-  <text x="562" y="224" font-family="'Courier New',monospace" font-size="9" fill="#444441">status</text>
-  <rect x="562" y="228" width="72" height="18" rx="4" fill="#E24B4A" fill-opacity="0.0">
-    <animate attributeName="fill-opacity" values="0;0;0;0.18;0.18;0;0;0" keyTimes="0;0.55;0.62;0.65;0.85;0.88;0.95;1" dur="3.2s" repeatCount="indefinite"/>
-  </rect>
-  <text x="598" y="241" font-family="'Courier New',monospace" font-size="10" font-weight="700" text-anchor="middle" fill="#444441">
-    <animate attributeName="fill" values="#444441;#444441;#444441;#E24B4A;#E24B4A;#1D9E75;#1D9E75;#444441" keyTimes="0;0.54;0.62;0.65;0.85;0.88;0.96;1" dur="3.2s" repeatCount="indefinite"/>
-    <animate attributeName="textContent" values="CLEAR;CLEAR;CLEAR;DETECTED;DETECTED;CLEAR;CLEAR;CLEAR" calcMode="discrete" keyTimes="0;0.54;0.62;0.65;0.85;0.88;0.96;1" dur="3.2s" repeatCount="indefinite"/>CLEAR
-  </text>
-
-  <!-- footer name -->
-  <text x="778" y="237" font-family="'Courier New',monospace" font-size="9" fill="#444441" text-anchor="end">github.com/jhrahman</text>
-
+<title>QA Automation, Bug Hunting, Release Quality, AI-Assisted Development</title>
+<desc>Animated radar banner: QA automation, bug hunting, release quality and AI-assisted development</desc>
+<rect width="800" height="300" rx="14" fill="#0d1117"/><rect width="800" height="300" rx="14" fill="#1D87A9" fill-opacity="0.05"/>
+<defs><clipPath id="beamclip"><circle cx="158" cy="150" r="122"/><rect x="158" y="84" width="624" height="170"/></clipPath></defs>
+<circle cx="158" cy="150" r="122" fill="none" stroke="#1D87A9" stroke-width="0.7" opacity="0.22"/>
+<circle cx="158" cy="150" r="85" fill="none" stroke="#1D87A9" stroke-width="0.7" opacity="0.16"/>
+<circle cx="158" cy="150" r="48" fill="none" stroke="#1D87A9" stroke-width="0.7" opacity="0.12"/>
+<line x1="36" y1="150" x2="280" y2="150" stroke="#1D87A9" stroke-width="0.5" opacity="0.14"/><line x1="158" y1="28" x2="158" y2="272" stroke="#1D87A9" stroke-width="0.5" opacity="0.14"/>
+<g><animateTransform attributeName="transform" type="rotate" from="0 158 150" to="-360 158 150" dur="3.2s" repeatCount="indefinite"/><g transform="translate(256,150)"><circle r="5.5" fill="#E24B4A"/><line x1="-3.8499999999999996" y1="-3.8499999999999996" x2="-9.35" y2="-9.35" stroke="#E24B4A" stroke-width="1.1" opacity="0.85"/><line x1="3.8499999999999996" y1="-3.8499999999999996" x2="9.35" y2="-9.35" stroke="#E24B4A" stroke-width="1.1" opacity="0.85"/><line x1="-5.5" y1="0" x2="-11.0" y2="0" stroke="#E24B4A" stroke-width="1.1" opacity="0.85"/><line x1="5.5" y1="0" x2="11.0" y2="0" stroke="#E24B4A" stroke-width="1.1" opacity="0.85"/><line x1="-3.8499999999999996" y1="3.8499999999999996" x2="-9.35" y2="9.35" stroke="#E24B4A" stroke-width="1.1" opacity="0.85"/><line x1="3.8499999999999996" y1="3.8499999999999996" x2="9.35" y2="9.35" stroke="#E24B4A" stroke-width="1.1" opacity="0.85"/></g></g>
+<g><animateTransform attributeName="transform" type="rotate" from="95 158 150" to="-265 158 150" dur="3.2s" repeatCount="indefinite"/><g transform="translate(222,150)"><circle r="4.5" fill="#EF9F27"/><line x1="-3.15" y1="-3.15" x2="-7.6499999999999995" y2="-7.6499999999999995" stroke="#EF9F27" stroke-width="1.1" opacity="0.85"/><line x1="3.15" y1="-3.15" x2="7.6499999999999995" y2="-7.6499999999999995" stroke="#EF9F27" stroke-width="1.1" opacity="0.85"/><line x1="-4.5" y1="0" x2="-9.0" y2="0" stroke="#EF9F27" stroke-width="1.1" opacity="0.85"/><line x1="4.5" y1="0" x2="9.0" y2="0" stroke="#EF9F27" stroke-width="1.1" opacity="0.85"/><line x1="-3.15" y1="3.15" x2="-7.6499999999999995" y2="7.6499999999999995" stroke="#EF9F27" stroke-width="1.1" opacity="0.85"/><line x1="3.15" y1="3.15" x2="7.6499999999999995" y2="7.6499999999999995" stroke="#EF9F27" stroke-width="1.1" opacity="0.85"/></g></g>
+<g><animateTransform attributeName="transform" type="rotate" from="200 158 150" to="-160 158 150" dur="3.2s" repeatCount="indefinite"/><g transform="translate(192,150)"><circle r="4" fill="#F09595"/><line x1="-2.8" y1="-2.8" x2="-6.8" y2="-6.8" stroke="#F09595" stroke-width="1.1" opacity="0.85"/><line x1="2.8" y1="-2.8" x2="6.8" y2="-6.8" stroke="#F09595" stroke-width="1.1" opacity="0.85"/><line x1="-4" y1="0" x2="-8" y2="0" stroke="#F09595" stroke-width="1.1" opacity="0.85"/><line x1="4" y1="0" x2="8" y2="0" stroke="#F09595" stroke-width="1.1" opacity="0.85"/><line x1="-2.8" y1="2.8" x2="-6.8" y2="6.8" stroke="#F09595" stroke-width="1.1" opacity="0.85"/><line x1="2.8" y1="2.8" x2="6.8" y2="6.8" stroke="#F09595" stroke-width="1.1" opacity="0.85"/></g></g>
+<g><animateTransform attributeName="transform" type="rotate" from="300 158 150" to="-60 158 150" dur="3.2s" repeatCount="indefinite"/><g transform="translate(236,150)"><circle r="3.5" fill="#7F77DD"/><line x1="-2.4499999999999997" y1="-2.4499999999999997" x2="-5.95" y2="-5.95" stroke="#7F77DD" stroke-width="1.1" opacity="0.85"/><line x1="2.4499999999999997" y1="-2.4499999999999997" x2="5.95" y2="-5.95" stroke="#7F77DD" stroke-width="1.1" opacity="0.85"/><line x1="-3.5" y1="0" x2="-7.0" y2="0" stroke="#7F77DD" stroke-width="1.1" opacity="0.85"/><line x1="3.5" y1="0" x2="7.0" y2="0" stroke="#7F77DD" stroke-width="1.1" opacity="0.85"/><line x1="-2.4499999999999997" y1="2.4499999999999997" x2="-5.95" y2="5.95" stroke="#7F77DD" stroke-width="1.1" opacity="0.85"/><line x1="2.4499999999999997" y1="2.4499999999999997" x2="5.95" y2="5.95" stroke="#7F77DD" stroke-width="1.1" opacity="0.85"/></g></g>
+<g><animateTransform attributeName="transform" type="rotate" from="155 158 150" to="-205 158 150" dur="3.2s" repeatCount="indefinite"/><g transform="translate(250,150)"><circle r="4" fill="#5CC0DE"/><line x1="-2.8" y1="-2.8" x2="-6.8" y2="-6.8" stroke="#5CC0DE" stroke-width="1.1" opacity="0.85"/><line x1="2.8" y1="-2.8" x2="6.8" y2="-6.8" stroke="#5CC0DE" stroke-width="1.1" opacity="0.85"/><line x1="-4" y1="0" x2="-8" y2="0" stroke="#5CC0DE" stroke-width="1.1" opacity="0.85"/><line x1="4" y1="0" x2="8" y2="0" stroke="#5CC0DE" stroke-width="1.1" opacity="0.85"/><line x1="-2.8" y1="2.8" x2="-6.8" y2="6.8" stroke="#5CC0DE" stroke-width="1.1" opacity="0.85"/><line x1="2.8" y1="2.8" x2="6.8" y2="6.8" stroke="#5CC0DE" stroke-width="1.1" opacity="0.85"/></g></g>
+<text x="328" y="36" font-family="'Courier New',Menlo,Consolas,monospace" font-size="10" fill="#5CC0DE" letter-spacing="2">QUALITY ENGINEER · QA · SECURITY · AI</text>
+<text x="328" y="64" font-family="'Courier New',Menlo,Consolas,monospace" font-size="25" font-weight="700" fill="#e6edf3" letter-spacing="-0.5">Automate. Hunt. Secure. Ship.</text>
+<text x="328" y="80" font-family="'Courier New',Menlo,Consolas,monospace" font-size="10.5" fill="#1D87A9">// quality for any software, from first test to production</text>
+<rect x="328" y="87" width="218" height="50" rx="6" fill="#1D87A9" fill-opacity="0.14" stroke="#1D87A9" stroke-width="0.8"/>
+<rect x="328" y="87" width="218" height="50" rx="6" fill="#1D87A9" opacity="0"><animate attributeName="opacity" values="0;0.36;0;0" keyTimes="0;0.03;0.32;1" dur="3.2s" begin="3.131s" repeatCount="indefinite"/></rect>
+<rect x="328" y="87" width="218" height="50" rx="6" fill="none" stroke="#ffffff" stroke-width="1.6" opacity="0"><animate attributeName="opacity" values="0;0.85;0;0" keyTimes="0;0.03;0.22;1" dur="3.2s" begin="3.131s" repeatCount="indefinite"/></rect>
+<circle cx="344" cy="102" r="8" fill="#1D87A9" fill-opacity="0.3"/>
+<text x="344" y="105.5" font-family="'Courier New',Menlo,Consolas,monospace" font-size="9" font-weight="700" fill="#e6edf3" text-anchor="middle">&lt;/&gt;</text>
+<text x="358" y="105" font-family="'Courier New',Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#e6edf3">QA AUTOMATION</text>
+<text x="340" y="119" font-family="'Courier New',Menlo,Consolas,monospace" font-size="9" fill="#8b949e">Playwright · TypeScript</text>
+<text x="340" y="130" font-family="'Courier New',Menlo,Consolas,monospace" font-size="9" fill="#8b949e">CI/CD · GitHub Actions</text>
+<rect x="560" y="87" width="218" height="50" rx="6" fill="#E24B4A" fill-opacity="0.14" stroke="#E24B4A" stroke-width="0.8"/>
+<rect x="560" y="87" width="218" height="50" rx="6" fill="#E24B4A" opacity="0"><animate attributeName="opacity" values="0;0.36;0;0" keyTimes="0;0.03;0.32;1" dur="3.2s" begin="3.162s" repeatCount="indefinite"/></rect>
+<rect x="560" y="87" width="218" height="50" rx="6" fill="none" stroke="#ffffff" stroke-width="1.6" opacity="0"><animate attributeName="opacity" values="0;0.85;0;0" keyTimes="0;0.03;0.22;1" dur="3.2s" begin="3.162s" repeatCount="indefinite"/></rect>
+<circle cx="576" cy="102" r="8" fill="#E24B4A" fill-opacity="0.3"/>
+<text x="576" y="105.5" font-family="'Courier New',Menlo,Consolas,monospace" font-size="9" font-weight="700" fill="#e6edf3" text-anchor="middle">!</text>
+<text x="590" y="105" font-family="'Courier New',Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#e6edf3">BUG HUNTING</text>
+<text x="572" y="119" font-family="'Courier New',Menlo,Consolas,monospace" font-size="9" fill="#8b949e">Exploratory · Defect triage</text>
+<text x="572" y="130" font-family="'Courier New',Menlo,Consolas,monospace" font-size="9" fill="#8b949e">Clear, reproducible reports</text>
+<rect x="328" y="142" width="218" height="50" rx="6" fill="#3FB950" fill-opacity="0.14" stroke="#3FB950" stroke-width="0.8"/>
+<rect x="328" y="142" width="218" height="50" rx="6" fill="#3FB950" opacity="0"><animate attributeName="opacity" values="0;0.36;0;0" keyTimes="0;0.03;0.32;1" dur="3.2s" begin="0.031s" repeatCount="indefinite"/></rect>
+<rect x="328" y="142" width="218" height="50" rx="6" fill="none" stroke="#ffffff" stroke-width="1.6" opacity="0"><animate attributeName="opacity" values="0;0.85;0;0" keyTimes="0;0.03;0.22;1" dur="3.2s" begin="0.031s" repeatCount="indefinite"/></rect>
+<circle cx="344" cy="157" r="8" fill="#3FB950" fill-opacity="0.3"/>
+<text x="344" y="160.5" font-family="'Courier New',Menlo,Consolas,monospace" font-size="9" font-weight="700" fill="#e6edf3" text-anchor="middle">⛨</text>
+<text x="358" y="160" font-family="'Courier New',Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#e6edf3">SECURITY TESTING</text>
+<text x="340" y="174" font-family="'Courier New',Menlo,Consolas,monospace" font-size="9" fill="#8b949e">OWASP ZAP · OWASP Top 10</text>
+<text x="340" y="185" font-family="'Courier New',Menlo,Consolas,monospace" font-size="9" fill="#8b949e">Injection · XSS · access control</text>
+<rect x="560" y="142" width="218" height="50" rx="6" fill="#EF9F27" fill-opacity="0.14" stroke="#EF9F27" stroke-width="0.8"/>
+<rect x="560" y="142" width="218" height="50" rx="6" fill="#EF9F27" opacity="0"><animate attributeName="opacity" values="0;0.36;0;0" keyTimes="0;0.03;0.32;1" dur="3.2s" begin="0.017s" repeatCount="indefinite"/></rect>
+<rect x="560" y="142" width="218" height="50" rx="6" fill="none" stroke="#ffffff" stroke-width="1.6" opacity="0"><animate attributeName="opacity" values="0;0.85;0;0" keyTimes="0;0.03;0.22;1" dur="3.2s" begin="0.017s" repeatCount="indefinite"/></rect>
+<circle cx="576" cy="157" r="8" fill="#EF9F27" fill-opacity="0.3"/>
+<text x="576" y="160.5" font-family="'Courier New',Menlo,Consolas,monospace" font-size="9" font-weight="700" fill="#e6edf3" text-anchor="middle">✓</text>
+<text x="590" y="160" font-family="'Courier New',Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#e6edf3">RELEASE QUALITY</text>
+<text x="572" y="174" font-family="'Courier New',Menlo,Consolas,monospace" font-size="9" fill="#8b949e">Regression · Quality gates</text>
+<text x="572" y="185" font-family="'Courier New',Menlo,Consolas,monospace" font-size="9" fill="#8b949e">Go / No-go confidence</text>
+<rect x="328" y="197" width="218" height="50" rx="6" fill="#7F77DD" fill-opacity="0.14" stroke="#7F77DD" stroke-width="0.8"/>
+<rect x="328" y="197" width="218" height="50" rx="6" fill="#7F77DD" opacity="0"><animate attributeName="opacity" values="0;0.36;0;0" keyTimes="0;0.03;0.32;1" dur="3.2s" begin="0.129s" repeatCount="indefinite"/></rect>
+<rect x="328" y="197" width="218" height="50" rx="6" fill="none" stroke="#ffffff" stroke-width="1.6" opacity="0"><animate attributeName="opacity" values="0;0.85;0;0" keyTimes="0;0.03;0.22;1" dur="3.2s" begin="0.129s" repeatCount="indefinite"/></rect>
+<circle cx="344" cy="212" r="8" fill="#7F77DD" fill-opacity="0.3"/>
+<text x="344" y="215.5" font-family="'Courier New',Menlo,Consolas,monospace" font-size="9" font-weight="700" fill="#e6edf3" text-anchor="middle">✦</text>
+<text x="358" y="215" font-family="'Courier New',Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#e6edf3">AI-ASSISTED DEV</text>
+<text x="340" y="229" font-family="'Courier New',Menlo,Consolas,monospace" font-size="9" fill="#8b949e">Claude Code workflows</text>
+<text x="340" y="240" font-family="'Courier New',Menlo,Consolas,monospace" font-size="9" fill="#8b949e">AI-driven test &amp; code</text>
+<rect x="560" y="197" width="218" height="50" rx="6" fill="#D4619A" fill-opacity="0.14" stroke="#D4619A" stroke-width="0.8"/>
+<rect x="560" y="197" width="218" height="50" rx="6" fill="#D4619A" opacity="0"><animate attributeName="opacity" values="0;0.36;0;0" keyTimes="0;0.03;0.32;1" dur="3.2s" begin="0.071s" repeatCount="indefinite"/></rect>
+<rect x="560" y="197" width="218" height="50" rx="6" fill="none" stroke="#ffffff" stroke-width="1.6" opacity="0"><animate attributeName="opacity" values="0;0.85;0;0" keyTimes="0;0.03;0.22;1" dur="3.2s" begin="0.071s" repeatCount="indefinite"/></rect>
+<circle cx="576" cy="212" r="8" fill="#D4619A" fill-opacity="0.3"/>
+<text x="576" y="215.5" font-family="'Courier New',Menlo,Consolas,monospace" font-size="9" font-weight="700" fill="#e6edf3" text-anchor="middle">⚙</text>
+<text x="590" y="215" font-family="'Courier New',Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#e6edf3">PRODUCTION SUPPORT</text>
+<text x="572" y="229" font-family="'Courier New',Menlo,Consolas,monospace" font-size="9" fill="#8b949e">L2 troubleshooting</text>
+<text x="572" y="240" font-family="'Courier New',Menlo,Consolas,monospace" font-size="9" fill="#8b949e">Incident triage · Root cause</text>
+<g clip-path="url(#beamclip)"><line x1="158" y1="150" x2="798" y2="150" stroke="#1D87A9" stroke-width="24" opacity="0.04"><animateTransform attributeName="transform" type="rotate" from="-36 158 150" to="324 158 150" dur="3.2s" repeatCount="indefinite"/></line></g>
+<g clip-path="url(#beamclip)"><line x1="158" y1="150" x2="798" y2="150" stroke="#1D87A9" stroke-width="15" opacity="0.09"><animateTransform attributeName="transform" type="rotate" from="-22 158 150" to="338 158 150" dur="3.2s" repeatCount="indefinite"/></line></g>
+<g clip-path="url(#beamclip)"><line x1="158" y1="150" x2="798" y2="150" stroke="#1D87A9" stroke-width="7" opacity="0.2"><animateTransform attributeName="transform" type="rotate" from="-11 158 150" to="349 158 150" dur="3.2s" repeatCount="indefinite"/></line></g>
+<g clip-path="url(#beamclip)"><line x1="158" y1="150" x2="798" y2="150" stroke="#5CC0DE" stroke-width="1.8" opacity="0.95"><animateTransform attributeName="transform" type="rotate" from="0 158 150" to="360 158 150" dur="3.2s" repeatCount="indefinite"/></line></g>
+<line x1="328" y1="256" x2="778" y2="256" stroke="#1D87A9" stroke-width="0.5" opacity="0.25"/>
+<circle cx="336" cy="275" r="4.5" fill="#1D87A9"><animate attributeName="opacity" values="1;0.2;1" dur="1.8s" repeatCount="indefinite"/></circle>
+<text x="348" y="279" font-family="'Courier New',Menlo,Consolas,monospace" font-size="10" fill="#1D87A9">scanning</text>
+<text x="426" y="268" font-family="'Courier New',Menlo,Consolas,monospace" font-size="9" fill="#8b949e">bugs caught</text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">0<animate attributeName="visibility" calcMode="discrete" values="visible;hidden;hidden" keyTimes="0;0.00653;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">1<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.00653;0.01313;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">2<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.01313;0.01980;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">3<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.01980;0.02654;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">4<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.02654;0.03336;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">5<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.03336;0.04025;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">6<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.04025;0.04721;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">7<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.04721;0.05427;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">8<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.05427;0.06140;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">9<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.06140;0.06862;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">10<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.06862;0.07594;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">11<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.07594;0.08334;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">12<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.08334;0.09085;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">13<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.09085;0.09846;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">14<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.09846;0.10617;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">15<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.10617;0.11400;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">16<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.11400;0.12194;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">17<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.12194;0.13000;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">18<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.13000;0.13819;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">19<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.13819;0.14651;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">20<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.14651;0.15497;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">21<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.15497;0.16358;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">22<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.16358;0.17235;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">23<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.17235;0.18128;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">24<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.18128;0.19038;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">25<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.19038;0.19967;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">26<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.19967;0.20915;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">27<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.20915;0.21884;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">28<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.21884;0.22875;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">29<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.22875;0.23890;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">30<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.23890;0.24931;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">31<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.24931;0.26000;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">32<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.26000;0.27099;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">33<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.27099;0.28230;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">34<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.28230;0.29398;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">35<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.29398;0.30605;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">36<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.30605;0.31856;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">37<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.31856;0.33157;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">38<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.33157;0.34512;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">39<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.34512;0.35931;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">40<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.35931;0.37423;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">41<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.37423;0.39000;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">42<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.39000;0.40679;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">43<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.40679;0.42483;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">44<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.42483;0.44445;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">45<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.44445;0.46615;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">46<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.46615;0.49078;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">47<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.49078;0.52000;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">48<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.52000;0.55808;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">49<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.55808;0.65000;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="426" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#E24B4A" visibility="hidden">50<animate attributeName="visibility" calcMode="discrete" values="hidden;visible;visible" keyTimes="0;0.65000;1" dur="8.0s" repeatCount="indefinite"/></text>
+<text x="506" y="268" font-family="'Courier New',Menlo,Consolas,monospace" font-size="9" fill="#8b949e">release gate</text>
+<text x="506" y="283" font-family="'Courier New',Menlo,Consolas,monospace" font-size="12" font-weight="900" fill="#3FB950">PASSED<animate attributeName="opacity" values="1;0.2;1" dur="1.8s" repeatCount="indefinite"/></text>
+<text x="778" y="281" font-family="'Courier New',Menlo,Consolas,monospace" font-size="9" fill="#8b949e" text-anchor="end">github.com/jhrahman</text>
 </svg>
