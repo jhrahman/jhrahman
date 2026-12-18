@@ -110,7 +110,7 @@
 ### 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jhrahman&theme=tokyo-night&hide_border=true" />
+  <img src="./assets/activity.svg" alt="GitHub contribution activity for jhrahman" />
 </p>
 
 
@@ -125,6 +125,8 @@
   <a href="mailto:jahidur011@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
   </a>
+  <br/><br/>
+  <img src="https://jhrahman-views.tflash978.workers.dev/" alt="Profile views"/>
 </p>
 
 

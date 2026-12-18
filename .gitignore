@@ -1,0 +1,5 @@
+# Local Claude Code files
+CLAUDE.md
+.claude/
+counter/.wrangler/
+counter/node_modules/

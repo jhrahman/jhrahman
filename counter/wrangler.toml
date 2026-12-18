@@ -1,0 +1,7 @@
+name = "jhrahman-views"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+[[kv_namespaces]]
+binding = "VIEWS"
+id = "bef18de0195d4d6295b8349531f2c9db"
