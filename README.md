@@ -125,8 +125,10 @@
   <a href="mailto:jahidur011@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
   </a>
-  <br/><br/>
-  <img src="https://jhrahman-views.tflash978.workers.dev/" alt="Profile views"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/jhrahman"><img src="https://jhrahman-views.tflash978.workers.dev/" alt="Profile views"/></a>
 </p>
 
 
